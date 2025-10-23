@@ -40,3 +40,11 @@
 .read-the-docs {
   color: #888;
 }
+
+
+.user{
+  border: 2px double gold;
+  padding: 7px;
+  margin-top: 20px;
+  border-radius: 30px;
+}
