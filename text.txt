@@ -1,0 +1,70 @@
+push a repo into a new repo 
+1.git remote -v
+
+then
+git remote add(set-url) origin https://github.com/rayhanbri/module-39.git
+
+1.know about index.html // what is root
+2.what is node_modules
+3.what app.jsx
+
+
+follow ... 
+1.app.jsx onclick 
+2.counter.jsx
+3.Batsman.jsx
+4.User.jsx
+5.friends.jsx
+6.friend.jsx
+7.player.jsx
+8. https://web.programming-hero.com/web-11/video/web-11-39-9-explore-react-official-documentation-
+
+
+What is Vite primarily used for in React development?
+
+Bundling and serving development builds
+
+In React, what does the useState Hook return?
+
+An array with the current state and a function to update it
+
+How can you prevent a useEffect Hook from running on every render?
+
+By passing an empty array as the second argument
+
+Is it true or false that we can't write the useEffect without a dependency array?
+False
+
+
+---
+Given the following code:
+
+useEffect(() => {
+ console.log('hello');
+}, [state1, state2]);
+Which statement is true for the above code?
+
+
+A
+'hello' will log after the component’s initial render
+
+B
+'hello' will log every time if state1 changes
+
+C
+'hello' will log every time if state2 changes
+
+D
+All of the above
+
+
+What will happen if we change the state without any useEffect or event?
+
+
+The component will render infinitely and crash the application
+
+
+What is the primary purpose of the useEffect Hook in React?
+
+
+To perform side effects in function components

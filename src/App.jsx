@@ -5,6 +5,7 @@ import Counter from './Counter'
 import Users from './User'
 import { Suspense } from 'react'
 import Friends from './Friends'
+import Players from './Players'
 
 
 // const fetchUser =  fetch('https://jsonplaceholder.typicode.com/users')
@@ -54,7 +55,9 @@ const friendPromise = fectchFriends();
       
      <button onClick={()=>alert('click 4')}>Click 4</button>
 
-     <button onClick={handle5}>Click 5</button>
+     {/* why we wrap it with array function , pitfall, */}
+
+     <button onClick={()=>handle5(5)}>Click 5</button>
      
 
      {/* ----------------------------
@@ -67,7 +70,7 @@ const friendPromise = fectchFriends();
       {/* -----------------------
        */}
 
-
+        {/* what is fallback  */}
       {/* <Suspense fallback={<h1 className='user'>loading ....</h1>}>
         <Users fetchUser = {fetchUser}></Users>
       </Suspense> */}
@@ -78,8 +81,10 @@ const friendPromise = fectchFriends();
 
       <Suspense fallback={<h2>friends are coming  for treat</h2>}>
       <Friends friendPromise={friendPromise}></Friends>
-
       </Suspense>
+
+
+      <Players></Players>
 
      
     </>
